@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kidsmoneyai.com/sitemap.xml
