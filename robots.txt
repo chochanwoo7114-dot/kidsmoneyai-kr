@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
 Sitemap: https://kidsmoneyai.com/sitemap.xml
+
+#DaumWebMasterTool:4cc7e1042b5318bc6ddee6029c936a468fb237d20775eb4be49158b7c23a269c:uEwY9d4V/BGPkzpGIDivrQ==
