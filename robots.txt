@@ -3,3 +3,50 @@ Allow: /
 Sitemap: https://kidsmoneyai.com/sitemap.xml
 
 #DaumWebMasterTool:4cc7e1042b5318bc6ddee6029c936a468fb237d20775eb4be49158b7c23a269c:uEwY9d4V/BGPkzpGIDivrQ==
+
+# AI 비서·검색 AI 환영 (2026-12-15) — 안내: /llms.txt
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
